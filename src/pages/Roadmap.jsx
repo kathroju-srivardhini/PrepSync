@@ -1,7 +1,7 @@
 import { useState } from "react";
 import Assessment from "./Assessment";
 function Roadmap({selectedCareer,currentLevel,selectedCareerData}){
-    const [completedTopics, setCompletedTopics] = useState([0]);
+    const [completedTopics, setCompletedTopics] = useState([]);
     const [testingTopic, setTestingTopic] = useState(null);
     const roadmapTopics= 
     currentLevel==="starting" ? selectedCareerData.learningPath.foundation : 
@@ -31,7 +31,7 @@ function Roadmap({selectedCareer,currentLevel,selectedCareerData}){
                     <ul>
                         {selectedCareerData.learningPath.foundation.map((item,index)=>{
                         const isCompleted=completedTopics.includes(index);
-                        const isLocked=index>completedTopics.length;
+                        const isLocked=index>0 && !completedTopics.includes(index-1);
                         const inProgress= !isCompleted && !isLocked;
                         return(
                         <li key={item}><b>{item}</b>
@@ -59,7 +59,7 @@ function Roadmap({selectedCareer,currentLevel,selectedCareerData}){
                     <ul>
                         {selectedCareerData.learningPath.core.map((item,index)=>{
                         const isCompleted=completedTopics.includes(index);
-                        const isLocked=index>completedTopics.length;
+                        const isLocked = index > 0 && !completedTopics.includes(index - 1);
                         const inProgress= !isCompleted && !isLocked;
                         return(
                         <li key={item}><b>{item}</b>
@@ -86,7 +86,7 @@ function Roadmap({selectedCareer,currentLevel,selectedCareerData}){
                     <ul>
                         {selectedCareerData.learningPath.specialization.map((item,index)=>{
                         const isCompleted=completedTopics.includes(index);
-                        const isLocked=index>completedTopics.length;
+                        const isLocked=index>0 && !completedTopics.includes(index-1);
                         const inProgress= !isCompleted && !isLocked;
                         return(
                         <li key={item}><b>{item}</b>
@@ -109,7 +109,17 @@ function Roadmap({selectedCareer,currentLevel,selectedCareerData}){
                 )}
                 </>
                 :
-                    <Assessment topic={roadmapTopics[testingTopic]} />
+                    <Assessment 
+                    career={selectedCareer}
+                    topic={roadmapTopics[testingTopic]}
+                    onPass={()=>{
+                        setCompletedTopics(prev=>
+                            prev.includes(testingTopic) ? prev : [...prev,testingTopic]
+                        );
+                        setTestingTopic(null);
+                    }}
+                    onBack={()=>setTestingTopic(null)}
+                    />
             }
         </div>
     );
