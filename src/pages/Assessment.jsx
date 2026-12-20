@@ -1,17 +1,47 @@
 import {useState} from 'react';
 import questionBank from "../Data/QuestionBank";
-function generateRandomQuestions(topicData){
-    // const shuffledQuestions=[...topicData.questions].sort(()=>Math.random()-0.5);
-    // return shuffledQuestions.slice(0,5);
-    //Fisher yates shuffle algorithm
-    const shuffledQuestions=[...topicData.questions];
-    for(let i=shuffledQuestions.length-1;i>0; i--){
-        let randomidx=Math.floor(Math.random()*(i+1));
-        let temp=shuffledQuestions[i];
-        shuffledQuestions[i]=shuffledQuestions[randomidx];
-        shuffledQuestions[randomidx]=temp;
+// Fisher-Yates shuffle
+function shuffleArray(array) {
+    const shuffled = [...array];
+
+    for (let i = shuffled.length - 1; i > 0; i--) {
+        const randomIdx = Math.floor(Math.random() * (i + 1));
+
+        [shuffled[i], shuffled[randomIdx]] =
+            [shuffled[randomIdx], shuffled[i]];
+    }
+
+    return shuffled;
 }
-return shuffledQuestions.slice(0,5);
+
+// Shuffle options without changing the correct answer
+function shuffleOptions(question) {
+    return {
+        ...question,
+        options: shuffleArray(question.options)
+    };
+}
+
+// Generate five random questions and shuffle their options
+function generateRandomQuestions(topicData, previousQuestions = []) {
+    if (!topicData || !topicData.questions?.length) {
+        return [];
+    }
+    const previousQuestionTexts = new Set(
+        previousQuestions.map(question => question.question)
+    );
+
+    const unusedQuestions = topicData.questions.filter(
+        question => !previousQuestionTexts.has(question.question)
+    );
+
+    const availableQuestions =
+        unusedQuestions.length >= 5
+            ? unusedQuestions
+            : topicData.questions;
+    return shuffleArray(availableQuestions)
+        .slice(0, 5)
+        .map(shuffleOptions);
 }
 function Assessment({career,topic, onPass, onBack}){
     const topicData=questionBank.find(
@@ -20,9 +50,10 @@ function Assessment({career,topic, onPass, onBack}){
     const [assQuestions,setAssQuestions]=useState(()=>{
         return generateRandomQuestions(topicData);
     });
+
     const [currentQuestionIndex,setCurrentQuestionIndex]=useState(0);
     const currentQuestion=assQuestions[currentQuestionIndex];
-    const [userAnswers,setUserAnswers]=useState(Array(5).fill(null));
+    const [userAnswers,setUserAnswers]=useState(Array(assQuestions.length).fill(null));
     const [result, setResult]=useState(null);
     const handleSubmit=()=>{
         const correctAnswers=assQuestions.filter(
@@ -30,17 +61,33 @@ function Assessment({career,topic, onPass, onBack}){
     );
     const score=correctAnswers.length;
     const percentage=(score/assQuestions.length)*100;
-    const passed=percentage>=70;
+    const passed=percentage>=80;
     setResult({
         score:score,
         percentage:percentage,
         passed:passed
     });
     }
+    // Handle missing topics safely
+    if (!topicData || assQuestions.length === 0) {
+        return (
+            <div>
+                <h3>Assessment unavailable</h3>
+                <p>
+                    Questions for this topic are not available yet.
+                    Please try another topic.
+                </p>
+                <button onClick={onBack}>Back</button>
+            </div>
+        );
+    }
+
     return(
         <div>
             {!result && (
                 <>
+                <h3> Question {currentQuestionIndex + 1} of {assQuestions.length}
+                </h3>
             <h3>{currentQuestion.question}</h3>
             <ul>
                 {
@@ -106,9 +153,13 @@ function Assessment({career,topic, onPass, onBack}){
          {result && !result.passed && (
             <>
             <button onClick={()=>{
-                setAssQuestions(generateRandomQuestions(topicData));
+                const newQuestions = generateRandomQuestions(
+                 topicData,
+                 assQuestions
+           );
+                setAssQuestions(newQuestions);
                 setCurrentQuestionIndex(0);
-                setUserAnswers(Array(5).fill(null));
+                setUserAnswers(Array(newQuestions.length).fill(null));
                 setResult(null);
             }}
             >Retake Assessment</button>

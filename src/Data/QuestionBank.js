@@ -3079,6 +3079,208 @@ addTopic("Mobile App Developer", "Testing", [
 ]);
 
 // ==========================================
+// MOBILE APP DEVELOPER — API INTEGRATION
+// ==========================================
+
+addTopic("Mobile App Developer", "API integration", [
+  q("What does API stand for?", "Application Programming Interface", "Advanced Programming Integration", "Application Process Internet", "Automated Program Instruction", "Application Programming Interface"),
+  q("Which HTTP method is commonly used to retrieve data from an API?", "POST", "GET", "DELETE", "PATCH", "GET"),
+  q("Which HTTP method is commonly used to create a new resource?", "GET", "DELETE", "POST", "HEAD", "POST"),
+  q("What does JSON primarily provide in API communication?", "A format for exchanging structured data", "A method for encrypting passwords", "A mobile operating system", "A database engine", "A format for exchanging structured data"),
+  q("What does HTTP status code 200 indicate?", "Resource not found", "Successful request", "Server error", "Unauthorized request", "Successful request"),
+  q("What does HTTP status code 404 indicate?", "Successful request", "Internal server error", "Resource not found", "Access forbidden", "Resource not found"),
+  q("Why is asynchronous API handling important in mobile applications?", "It prevents network requests from blocking the user interface", "It permanently removes network latency", "It stores every response in the source code", "It disables user interaction", "It prevents network requests from blocking the user interface"),
+  q("What should a mobile application do when an API request fails?", "Continue as if the request succeeded", "Handle the error and provide appropriate feedback", "Delete the application data", "Ignore the response status", "Handle the error and provide appropriate feedback"),
+  q("What is an API endpoint?", "A specific URL or address where an API resource or operation is available", "A mobile device's battery level", "A database password", "A user interface component", "A specific URL or address where an API resource or operation is available"),
+  q("Why should sensitive API credentials not be hardcoded in a mobile app?", "They can potentially be extracted from the application package", "They make the application load faster", "They prevent JSON parsing", "They increase screen resolution", "They can potentially be extracted from the application package")
+]);
+
+
+
+// ==========================================
+// DATA SCIENTIST — FOUNDATION
+// ==========================================
+
+addTopic("Data Scientist", "Python", [
+  q("Which keyword is used to define a function in Python?", "func", "function", "def", "define", "def"),
+  q("What is the output of len([10, 20, 30])?", "2", "3", "4", "10", "3"),
+  q("Which data type stores key-value pairs?", "List", "Tuple", "Set", "Dictionary", "Dictionary"),
+  q("Which operator is used for exponentiation in Python?", "^", "**", "//", "%", "**"),
+  q("What does range(2, 6) generate?", "2, 3, 4, 5", "2, 3, 4, 5, 6", "1, 2, 3, 4, 5", "3, 4, 5, 6", "2, 3, 4, 5"),
+  q("Which method adds an item to the end of a list?", "add()", "insert()", "append()", "extendOne()", "append()"),
+  q("What is the result of 10 // 3 in Python?", "3.33", "3", "1", "4", "3"),
+  q("Which statement handles an exception in Python?", "catch", "except", "error", "handle", "except"),
+  q("What is the output of bool([])?", "True", "None", "False", "Error", "False"),
+  q("Which keyword is used to import a module?", "include", "using", "require", "import", "import")
+]);
+
+addTopic("Data Scientist", "Basic mathematics", [
+  q("What is the mean of 2, 4, 6 and 8?", "4", "5", "6", "8", "5"),
+  q("What is the median of 3, 7, 9, 11 and 15?", "7", "8", "9", "11", "9"),
+  q("What is the square of 12?", "124", "144", "132", "154", "144"),
+  q("What is 20% of 250?", "25", "40", "50", "60", "50"),
+  q("If x + 7 = 15, what is x?", "6", "7", "8", "9", "8"),
+  q("What is the range of the values 4, 9, 12 and 18?", "12", "13", "14", "18", "14"),
+  q("What is the probability of getting heads when tossing a fair coin?", "1/4", "1/3", "1/2", "1", "1/2"),
+  q("What is the value of 3 squared plus 4 squared?", "12", "25", "49", "7", "25"),
+  q("A dataset has values 5, 5, 7, 8 and 10. What is its mode?", "5", "7", "8", "10", "5"),
+  q("If a value increases from 80 to 100, what is the percentage increase?", "20%", "25%", "30%", "40%", "25%")
+]);
+
+addTopic("Data Scientist", "Statistics", [
+  q("What does the mean represent in a dataset?", "The most frequent value", "The middle value", "The arithmetic average", "The largest value", "The arithmetic average"),
+  q("Which measure is most resistant to extreme outliers?", "Mean", "Median", "Range", "Variance", "Median"),
+  q("What does standard deviation measure?", "Central value", "Data spread around the mean", "Number of observations", "Most frequent value", "Data spread around the mean"),
+  q("What is the null hypothesis commonly represented by?", "H1", "H0", "Ha", "R2", "H0"),
+  q("What does a p-value help assess?", "The probability of observing results at least as extreme under the null hypothesis", "The size of a dataset", "The number of missing values", "The accuracy of every prediction", "The probability of observing results at least as extreme under the null hypothesis"),
+  q("What is a population in statistics?", "A subset selected for analysis", "The entire group being studied", "Only numerical observations", "A type of graph", "The entire group being studied"),
+  q("What is a sample?", "The entire population", "A selected subset of a population", "A calculated average", "A probability distribution", "A selected subset of a population"),
+  q("What does correlation measure?", "Causation between variables", "The strength and direction of association between variables", "The difference between medians", "The number of categories", "The strength and direction of association between variables"),
+  q("What is the possible range of a correlation coefficient?", "0 to 1", "-1 to 1", "-10 to 10", "0 to 100", "-1 to 1"),
+  q("What does a 95% confidence level mean in repeated sampling?", "95% of observations are correct", "95% of constructed intervals would contain the true parameter", "The sample mean is always within 5% of the population mean", "The null hypothesis has a 95% chance of being true", "95% of constructed intervals would contain the true parameter")
+]);
+
+addTopic("Data Scientist", "SQL", [
+  q("Which SQL command retrieves data from a table?", "GET", "FETCH", "SELECT", "OPEN", "SELECT"),
+  q("Which clause filters rows before grouping?", "HAVING", "WHERE", "ORDER BY", "GROUP BY", "WHERE"),
+  q("Which clause groups rows that share values?", "GROUP BY", "ORDER BY", "DISTINCT", "JOIN", "GROUP BY"),
+  q("Which function counts rows?", "SUM()", "TOTAL()", "COUNT()", "NUMBER()", "COUNT()"),
+  q("Which clause filters groups after aggregation?", "WHERE", "HAVING", "LIMIT", "FROM", "HAVING"),
+  q("Which JOIN returns only matching rows from both tables?", "LEFT JOIN", "RIGHT JOIN", "FULL OUTER JOIN", "INNER JOIN", "INNER JOIN"),
+  q("Which keyword removes duplicate rows from query results?", "UNIQUE", "DISTINCT", "SINGLE", "DIFFERENT", "DISTINCT"),
+  q("Which command modifies existing rows in a table?", "CHANGE", "ALTER", "UPDATE", "MODIFY", "UPDATE"),
+  q("Which constraint uniquely identifies each row in a table?", "FOREIGN KEY", "CHECK", "PRIMARY KEY", "DEFAULT", "PRIMARY KEY"),
+  q("Which SQL expression sorts results in descending order?", "ORDER BY column ASC", "SORT column DESC", "ORDER BY column DESC", "GROUP BY column DESC", "ORDER BY column DESC")
+]);
+
+
+// ==========================================
+// DATA SCIENTIST — CORE
+// ==========================================
+
+addTopic("Data Scientist", "NumPy", [
+  q("Which function creates a NumPy array?", "np.list()", "np.array()", "np.create()", "np.vector()", "np.array()"),
+  q("What does the shape attribute of an array return?", "Its data type", "Its dimensions and size along each dimension", "Its total memory usage", "Its maximum value", "Its dimensions and size along each dimension"),
+  q("Which attribute returns the number of dimensions of an array?", "size", "shape", "ndim", "dtype", "ndim"),
+  q("Which function creates an array filled with zeros?", "np.empty()", "np.zeros()", "np.full()", "np.blank()", "np.zeros()"),
+  q("Which function calculates the arithmetic mean of array elements?", "np.average()", "np.mean()", "np.middle()", "np.center()", "np.mean()"),
+  q("What does arr.reshape(2, 3) attempt to do?", "Sort the array", "Convert it into 2 rows and 3 columns", "Remove 2 elements", "Multiply each element by 3", "Convert it into 2 rows and 3 columns"),
+  q("Which operator performs element-wise multiplication between compatible NumPy arrays?", "A @ B", "A * B", "A // B", "A ** B", "A * B"),
+  q("Which function returns the maximum element of an array?", "np.high()", "np.max()", "np.top()", "np.maximum_value()", "np.max()"),
+  q("What is broadcasting in NumPy?", "Sending arrays over a network", "Performing operations on arrays with compatible shapes", "Converting arrays into strings", "Sorting multidimensional arrays", "Performing operations on arrays with compatible shapes"),
+  q("Which function generates evenly spaced values over a specified interval?", "np.arange()", "np.linspace()", "np.random()", "np.range()", "np.linspace()")
+]);
+
+addTopic("Data Scientist", "Pandas", [
+  q("Which Pandas structure represents a two-dimensional labeled table?", "Series", "DataFrame", "Index", "Array", "DataFrame"),
+  q("Which function reads a CSV file into a DataFrame?", "pd.open_csv()", "pd.read_csv()", "pd.load_csv()", "pd.csv_read()", "pd.read_csv()"),
+  q("Which method displays the first five rows by default?", "tail()", "describe()", "head()", "info()", "head()"),
+  q("Which attribute returns the column names of a DataFrame?", "columns", "rows", "values", "dtypes", "columns"),
+  q("Which method identifies missing values in a DataFrame?", "isnull()", "iszero()", "empty()", "missing()", "isnull()"),
+  q("Which method removes rows containing missing values by default?", "fillna()", "dropna()", "remove_null()", "replace()", "dropna()"),
+  q("Which method replaces missing values with a specified value?", "dropna()", "fillna()", "reset_index()", "rename()", "fillna()"),
+  q("Which method groups data based on one or more columns?", "sort_values()", "groupby()", "merge()", "concat()", "groupby()"),
+  q("Which function combines DataFrames using matching key columns?", "pd.merge()", "pd.reshape()", "pd.sort()", "pd.filter()", "pd.merge()"),
+  q("Which method provides summary statistics for numerical columns by default?", "head()", "describe()", "sample()", "count()", "describe()")
+]);
+
+addTopic("Data Scientist", "Data cleaning", [
+  q("What is data cleaning?", "Creating new databases", "Identifying and correcting inaccurate, incomplete or inconsistent data", "Training a machine learning model", "Designing charts", "Identifying and correcting inaccurate, incomplete or inconsistent data"),
+  q("What is a missing value?", "A value stored as zero", "An observation whose value is unavailable or unrecorded", "A duplicated row", "A negative number", "An observation whose value is unavailable or unrecorded"),
+  q("Which approach can be used to handle missing numerical values?", "Always replace them with zero", "Impute them using an appropriate statistic such as the median", "Delete the entire dataset", "Convert all values to strings", "Impute them using an appropriate statistic such as the median"),
+  q("What is a duplicate record?", "A record with a unique identifier", "A repeated record representing the same observation", "A record with missing values", "A record containing only numbers", "A repeated record representing the same observation"),
+  q("Why should inconsistent date formats be standardized?", "To increase the number of records", "To support reliable parsing, comparison and analysis", "To remove all dates", "To convert dates into random values", "To support reliable parsing, comparison and analysis"),
+  q("What is an outlier?", "A value that is unusually far from most observations", "The most frequent value", "A missing column", "A duplicate table", "A value that is unusually far from most observations"),
+  q("Which method is commonly used to detect potential outliers using quartiles?", "IQR method", "One-hot encoding", "Min-max sorting", "String matching", "IQR method"),
+  q("Why is it important to validate data types?", "To make every column a string", "To ensure values are represented appropriately for analysis", "To increase duplicate records", "To remove column names", "To ensure values are represented appropriately for analysis"),
+  q("What is one-hot encoding used for?", "Removing numerical columns", "Representing categorical values as binary indicator columns", "Filling missing dates", "Detecting duplicate rows", "Representing categorical values as binary indicator columns"),
+  q("Why should data cleaning decisions be documented?", "To make datasets larger", "To make transformations transparent and reproducible", "To avoid checking the results", "To hide missing values", "To make transformations transparent and reproducible")
+]);
+
+addTopic("Data Scientist", "Data visualization", [
+  q("Which chart is commonly used to show trends over time?", "Pie chart", "Line chart", "Treemap", "Box plot", "Line chart"),
+  q("Which chart is suitable for comparing values across categories?", "Bar chart", "Scatter plot", "Histogram", "Heatmap", "Bar chart"),
+  q("Which chart shows the distribution of a numerical variable using bins?", "Pie chart", "Histogram", "Line chart", "Network graph", "Histogram"),
+  q("Which chart helps visualize the relationship between two numerical variables?", "Pie chart", "Scatter plot", "Stacked bar chart", "Treemap", "Scatter plot"),
+  q("What does a box plot commonly summarize?", "Only the mean", "Median, quartiles and potential outliers", "Only category names", "Time-series trends", "Median, quartiles and potential outliers"),
+  q("What is the purpose of a chart legend?", "To calculate averages", "To explain the meaning of visual encodings or data series", "To remove outliers", "To sort the dataset", "To explain the meaning of visual encodings or data series"),
+  q("Why should axes be labeled?", "To decorate the chart", "To clarify what quantities and units are represented", "To increase the number of data points", "To hide the scale", "To clarify what quantities and units are represented"),
+  q("Which visualization is commonly used to display a correlation matrix?", "Heatmap", "Pie chart", "Area chart", "Funnel chart", "Heatmap"),
+  q("What can a misleading truncated y-axis do in a bar chart?", "Improve data accuracy", "Exaggerate or distort apparent differences", "Remove missing values", "Normalize the dataset", "Exaggerate or distort apparent differences"),
+  q("Which chart is useful for displaying parts of a whole across categories?", "Pie chart", "Scatter plot", "Line chart", "Histogram", "Pie chart")
+]);
+
+addTopic("Data Scientist", "Exploratory data analysis", [
+  q("What is the primary purpose of exploratory data analysis (EDA)?", "To deploy a model", "To understand data structure, patterns and anomalies", "To create user interfaces", "To encrypt a database", "To understand data structure, patterns and anomalies"),
+  q("Which method in Pandas provides column data types and non-null counts?", "head()", "info()", "sample()", "sort_values()", "info()"),
+  q("Why calculate summary statistics during EDA?", "To understand central tendency and spread", "To automatically deploy models", "To remove every categorical column", "To generate passwords", "To understand central tendency and spread"),
+  q("What can a correlation matrix help identify?", "Associations between numerical variables", "The exact cause of every outcome", "Missing file locations", "Database permissions", "Associations between numerical variables"),
+  q("Why examine the distribution of a numerical feature?", "To understand its spread, skewness and possible outliers", "To rename the feature", "To convert it into a database", "To remove all observations", "To understand its spread, skewness and possible outliers"),
+  q("What does a highly skewed distribution indicate?", "The data is perfectly symmetric", "The distribution has an asymmetric tail", "All values are identical", "The dataset has no numerical values", "The distribution has an asymmetric tail"),
+  q("Why compare a target variable with individual features during EDA?", "To explore potential relationships with the target", "To guarantee model accuracy", "To delete the target variable", "To change the dataset format", "To explore potential relationships with the target"),
+  q("What is data leakage in the context of model development?", "Using information during training that would not legitimately be available at prediction time", "Removing duplicate rows", "Splitting data into columns", "Visualizing a histogram", "Using information during training that would not legitimately be available at prediction time"),
+  q("Why should train-test splitting be considered before certain preprocessing steps?", "To prevent information from the test set leaking into training transformations", "To increase the number of features", "To make every column categorical", "To avoid evaluating the model", "To prevent information from the test set leaking into training transformations"),
+  q("What is a useful outcome of EDA?", "A better understanding of data quality and modeling considerations", "A guarantee that the model will be perfect", "An automatically selected production server", "A replacement for model evaluation", "A better understanding of data quality and modeling considerations")
+]);
+
+
+// ==========================================
+// DATA SCIENTIST — SPECIALIZATION
+// ==========================================
+
+addTopic("Data Scientist", "Machine Learning", [
+  q("What is supervised learning?", "Learning without any data", "Learning from labeled training data", "Learning only through rewards", "Learning without features", "Learning from labeled training data"),
+  q("Which is an example of a classification problem?", "Predicting house prices", "Predicting whether an email is spam", "Estimating rainfall amount", "Predicting temperature", "Predicting whether an email is spam"),
+  q("Which algorithm is commonly used for regression?", "Linear Regression", "K-Means", "Apriori", "DBSCAN", "Linear Regression"),
+  q("What is clustering?", "Assigning observations to predefined labels", "Grouping similar observations without predefined labels", "Predicting continuous values", "Removing all features", "Grouping similar observations without predefined labels"),
+  q("What is the purpose of a training dataset?", "To evaluate only final performance", "To fit the model and learn patterns", "To store application passwords", "To replace the target variable", "To fit the model and learn patterns"),
+  q("What is overfitting?", "A model performs poorly on training and test data", "A model learns training data too closely and generalizes poorly", "A model has no parameters", "A model always predicts the mean", "A model learns training data too closely and generalizes poorly"),
+  q("What is underfitting?", "A model is too simple to capture important patterns", "A model memorizes training examples", "A model has perfect test performance", "A model uses too many features", "A model is too simple to capture important patterns"),
+  q("Which technique can help reduce overfitting?", "Increasing model complexity without limit", "Regularization", "Training on the test set", "Removing validation", "Regularization"),
+  q("What is an unsupervised learning algorithm?", "Linear Regression", "Logistic Regression", "K-Means", "Decision Tree Classifier", "K-Means"),
+  q("What is the main purpose of a validation dataset?", "To tune model choices and hyperparameters", "To permanently replace training data", "To store raw images", "To calculate database indexes", "To tune model choices and hyperparameters")
+]);
+
+addTopic("Data Scientist", "Model evaluation", [
+  q("What does accuracy measure in classification?", "Correct predictions divided by total predictions", "False positives divided by all positives", "Correct positive predictions divided by predicted positives", "Errors divided by features", "Correct predictions divided by total predictions"),
+  q("What is precision?", "True positives divided by all actual positives", "True positives divided by all predicted positives", "True negatives divided by all predictions", "Correct predictions divided by total predictions", "True positives divided by all predicted positives"),
+  q("What is recall?", "True positives divided by all actual positives", "True positives divided by all predicted positives", "False positives divided by actual positives", "True negatives divided by all actual negatives", "True positives divided by all actual positives"),
+  q("What does the F1-score combine?", "Accuracy and specificity", "Precision and recall", "Mean and median", "Bias and variance", "Precision and recall"),
+  q("When is a confusion matrix useful?", "To inspect classification prediction outcomes", "To calculate database storage", "To normalize numerical features", "To visualize source code", "To inspect classification prediction outcomes"),
+  q("What is mean squared error (MSE)?", "The average of absolute errors", "The average of squared prediction errors", "The percentage of correct classifications", "The square root of the mean error", "The average of squared prediction errors"),
+  q("What does a lower MAE generally indicate?", "Larger average absolute prediction errors", "Smaller average absolute prediction errors", "More classification errors", "Higher feature correlation", "Smaller average absolute prediction errors"),
+  q("Why should test data be kept separate from model training?", "To estimate performance on unseen data", "To increase training accuracy artificially", "To select the training labels", "To remove all model parameters", "To estimate performance on unseen data"),
+  q("What is cross-validation?", "Evaluating a model across multiple train-validation splits", "Training on the test set repeatedly", "Removing all validation data", "Using only one observation", "Evaluating a model across multiple train-validation splits"),
+  q("What does ROC-AUC measure?", "Area under the receiver operating characteristic curve", "Average of all feature values", "Number of model parameters", "Mean absolute prediction error", "Area under the receiver operating characteristic curve")
+]);
+
+addTopic("Data Scientist", "Feature engineering", [
+  q("What is feature engineering?", "Creating or transforming input variables to improve model usefulness", "Deleting the target variable", "Deploying a database", "Writing application documentation", "Creating or transforming input variables to improve model usefulness"),
+  q("What is one-hot encoding used for?", "Converting categorical values into binary indicator features", "Converting text into dates", "Removing numerical values", "Calculating standard deviation", "Converting categorical values into binary indicator features"),
+  q("What does standardization typically do?", "Scales features to have mean 0 and standard deviation 1", "Scales all values between 0 and 1", "Removes all negative values", "Converts every value into an integer", "Scales features to have mean 0 and standard deviation 1"),
+  q("What is min-max scaling?", "Transforming values to a specified range, commonly 0 to 1", "Converting values into text", "Removing all outliers", "Grouping data into clusters", "Transforming values to a specified range, commonly 0 to 1"),
+  q("What is feature selection?", "Choosing relevant input features for a model", "Creating duplicate observations", "Increasing every feature value", "Replacing labels with random values", "Choosing relevant input features for a model"),
+  q("Why might a date column be transformed into month and day-of-week features?", "To expose potentially useful calendar patterns", "To remove all temporal information", "To guarantee higher accuracy", "To convert dates into target labels", "To expose potentially useful calendar patterns"),
+  q("What is a polynomial feature?", "A feature created using powers or interactions of existing features", "A feature that always contains text", "A feature with missing values only", "A feature used only for clustering", "A feature created using powers or interactions of existing features"),
+  q("Why should feature scaling be fitted only on training data?", "To prevent information from validation or test data leaking into preprocessing", "To increase the number of test rows", "To remove the target variable", "To ensure all features are binary", "To prevent information from validation or test data leaking into preprocessing"),
+  q("What is dimensionality reduction?", "Reducing the number of features while retaining useful information", "Increasing the number of observations", "Converting a dataset into a database", "Adding duplicate columns", "Reducing the number of features while retaining useful information"),
+  q("What is data leakage during feature engineering?", "Using information unavailable at prediction time to create features", "Scaling features using training data", "Removing duplicate columns", "Creating a feature from a valid input", "Using information unavailable at prediction time to create features")
+]);
+
+addTopic("Data Scientist", "Scikit-learn", [
+  q("Which Scikit-learn module contains common classification and regression algorithms?", "sklearn.model_selection", "sklearn.linear_model", "sklearn.preprocessing", "sklearn.metrics", "sklearn.linear_model"),
+  q("Which function splits data into training and testing sets?", "train_test_split()", "split_dataset()", "divide_data()", "test_train()", "train_test_split()"),
+  q("Which method trains a Scikit-learn estimator?", "transform()", "predict()", "fit()", "score_only()", "fit()"),
+  q("Which method generates predictions from a fitted estimator?", "fit()", "predict()", "describe()", "encode()", "predict()"),
+  q("Which Scikit-learn class implements logistic regression?", "LinearRegression", "LogisticRegression", "KMeans", "StandardScaler", "LogisticRegression"),
+  q("Which class is commonly used to scale features to zero mean and unit variance?", "MinMaxScaler", "LabelEncoder", "StandardScaler", "OneHotEncoder", "StandardScaler"),
+  q("Which utility helps combine preprocessing steps and an estimator into one workflow?", "Pipeline", "DataFrame", "Dictionary", "ArrayList", "Pipeline"),
+  q("Which function can calculate classification accuracy?", "mean_squared_error()", "accuracy_score()", "r2_score()", "mean_absolute_error()", "accuracy_score()"),
+  q("What does random_state help control in functions such as train_test_split()?", "The number of features", "The randomization for reproducible results", "The model's learning rate", "The dataset's data type", "The randomization for reproducible results"),
+  q("Why use cross_val_score()?", "To evaluate an estimator across cross-validation splits", "To remove missing values", "To create database tables", "To deploy a model automatically", "To evaluate an estimator across cross-validation splits")
+]);
+
+// ==========================================
 // FINAL VALIDATION AND CLEANUP
 // ==========================================
 
