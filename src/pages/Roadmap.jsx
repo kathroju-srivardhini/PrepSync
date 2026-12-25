@@ -1,16 +1,49 @@
 import { useState } from "react";
 import Assessment from "./Assessment";
+import LearningPage from "../components/LearningPage.jsx";
 function Roadmap({selectedCareer,currentLevel,selectedCareerData}){
     const [completedTopics, setCompletedTopics] = useState([]);
     const [testingTopic, setTestingTopic] = useState(null);
     const roadmapTopics= 
     currentLevel==="starting" ? selectedCareerData.learningPath.foundation : 
     currentLevel==="fundamentals" ? selectedCareerData.learningPath.core : selectedCareerData.learningPath.specialization;
+    const [learningTopic, setLearningTopic]=useState(null);
+    const [selectedLanguage, setSelectedLanguage]=useState(null);
     return(
         <div>
-            {testingTopic===null
-            ?
-            <>
+        {learningTopic!==null 
+        ?
+        <>
+        <h2>Learning Page</h2>
+        <LearningPage
+        topic={learningTopic}
+        selectedLanguage={selectedLanguage}
+        onLanguageSelect={setSelectedLanguage}
+        onBack={()=>{
+            setLearningTopic(null);
+            setSelectedLanguage(null);
+        }}
+        />
+        </>
+        :
+        testingTopic!==null
+        ?
+        
+        <Assessment 
+                    career={selectedCareer}
+                    topic={roadmapTopics[testingTopic]}
+                    onPass={()=>{
+                        setCompletedTopics(prev=>
+                            prev.includes(testingTopic) ? prev : [...prev,testingTopic]
+                        );
+                        setTestingTopic(null);
+                    }}
+                    onBack={()=>setTestingTopic(null)}
+                    />
+        
+        :
+
+        <>
             <h2>Roadmap</h2>
             <p>Career: {selectedCareer}</p>
             <p>Level: {currentLevel}</p>
@@ -41,6 +74,10 @@ function Roadmap({selectedCareer,currentLevel,selectedCareerData}){
                         {inProgress && <span>→In Progress</span>}
                         <br></br>
                         <button
+                        onClick={()=>{
+                            setLearningTopic(item);
+                            setSelectedLanguage(null);
+                        }}
                         disabled={isLocked}
                         >Learn</button>
                         <button
@@ -70,6 +107,10 @@ function Roadmap({selectedCareer,currentLevel,selectedCareerData}){
                         <br></br>
                         <button
                         disabled={isLocked}
+                        onClick={()=>{
+                            setLearningTopic(item);
+                            setSelectedLanguage(null);
+                        }}
                         >Learn</button>
                         <button
                         disabled={isLocked}
@@ -97,6 +138,10 @@ function Roadmap({selectedCareer,currentLevel,selectedCareerData}){
                         <br></br>
                         <button
                         disabled={isLocked}
+                        onClick={()=>{
+                            setLearningTopic(item);
+                            setSelectedLanguage(null);
+                        }}
                         >Learn</button>
                         <button
                         disabled={isLocked}
@@ -108,19 +153,8 @@ function Roadmap({selectedCareer,currentLevel,selectedCareerData}){
                     </>
                 )}
                 </>
-                :
-                    <Assessment 
-                    career={selectedCareer}
-                    topic={roadmapTopics[testingTopic]}
-                    onPass={()=>{
-                        setCompletedTopics(prev=>
-                            prev.includes(testingTopic) ? prev : [...prev,testingTopic]
-                        );
-                        setTestingTopic(null);
-                    }}
-                    onBack={()=>setTestingTopic(null)}
-                    />
-            }
+        }
+            
         </div>
     );
 }

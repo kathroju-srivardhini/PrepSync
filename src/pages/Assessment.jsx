@@ -3,14 +3,11 @@ import questionBank from "../Data/QuestionBank";
 // Fisher-Yates shuffle
 function shuffleArray(array) {
     const shuffled = [...array];
-
     for (let i = shuffled.length - 1; i > 0; i--) {
         const randomIdx = Math.floor(Math.random() * (i + 1));
-
         [shuffled[i], shuffled[randomIdx]] =
-            [shuffled[randomIdx], shuffled[i]];
+            [shuffled[randomIdx], shuffled[i]]; //swapping elements
     }
-
     return shuffled;
 }
 
@@ -65,7 +62,16 @@ function Assessment({career,topic, onPass, onBack}){
     setResult({
         score:score,
         percentage:percentage,
-        passed:passed
+        passed:passed,
+        review:assQuestions.map((question,index)=>{
+            return {
+                question:question.question,
+                yourAnswer: userAnswers[index],
+                correctAnswer: question.answer,
+                isCorrect: question.answer===userAnswers[index]
+            };
+        }
+    )
     });
     }
     // Handle missing topics safely
@@ -144,6 +150,17 @@ function Assessment({career,topic, onPass, onBack}){
             <h2>{result.percentage}%</h2>
             <p>{result.score}/{assQuestions.length} correct</p>
             <p>{result.passed ? "Passed" : "Failed"}</p>
+            <h3>Review Answers</h3>
+            <ul>
+                {result.review.map((item,index)=>(
+                    <li key={index}>
+                        <p><strong>Question:</strong> {item.question}</p>
+                        <p><strong>Your Answer:</strong> {item.yourAnswer || "Not answered"}</p>
+                        <p><strong>Correct Answer:</strong> {item.correctAnswer}</p>
+                        <p><strong>Status:</strong> {item.isCorrect ? "Correct" : "Incorrect"}</p>
+                    </li>
+                ))}
+            </ul>
         </div>
          )}
          {result?.passed && (
