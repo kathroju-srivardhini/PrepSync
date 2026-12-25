@@ -769,7 +769,7 @@ addTopic("Software Engineer", "Learn deployment", [
 // 2. JAVA DEVELOPER — FOUNDATION
 // ======================================================
 
-addTopic("Java Developer", "Java basics", [
+addTopic("Java Developer", "Introduction to Java and JVM", [
   q("Which organization originally developed Java?", "Sun Microsystems", "Microsoft", "IBM", "Apple", "Sun Microsystems"),
   q("Which file extension is commonly used for Java source files?", ".java", ".class", ".js", ".jar", ".java"),
   q("Which method is the standard entry point of a traditional Java application?", "public static void main(String[] args)", "public void start()", "private static int run()", "protected main()", "public static void main(String[] args)"),
@@ -780,6 +780,172 @@ addTopic("Java Developer", "Java basics", [
   q("Which statement prints text followed by a new line in Java?", "System.out.println()", "System.in.read()", "System.err.close()", "System.exit()", "System.out.println()"),
   q("What is Java bytecode?", "Platform-independent instructions executed by the JVM", "A type of HTML document", "A database query", "A CPU hardware component", "Platform-independent instructions executed by the JVM"),
   q("Which keyword declares a class in Java?", "class", "struct", "define", "function", "class")
+]);
+
+addTopic("Java Developer", "Installing JDK and setting up an IDE", [
+  q(
+    "What is the primary purpose of the JDK?",
+    "To develop, compile and run Java applications",
+    "To design database tables",
+    "To manage computer hardware",
+    "To create HTML web pages",
+    "To develop, compile and run Java applications"
+  ),
+  q(
+    "Which tool is used to compile Java source code?",
+    "java",
+    "javac",
+    "javadoc",
+    "jshell",
+    "javac"
+  ),
+  q(
+    "What is the file extension of a Java source file?",
+    ".class",
+    ".exe",
+    ".java",
+    ".jar",
+    ".java"
+  ),
+  q(
+    "What is the file extension of compiled Java bytecode?",
+    ".java",
+    ".class",
+    ".txt",
+    ".html",
+    ".class"
+  ),
+  q(
+    "Which command is commonly used to check the installed Java runtime version?",
+    "javac -version",
+    "java -version",
+    "java --install",
+    "jdk --check",
+    "java -version"
+  ),
+  q(
+    "What is the purpose of an IDE?",
+    "To provide tools for writing, running and debugging code",
+    "To replace the Java compiler",
+    "To increase the computer's RAM",
+    "To manage internet connectivity",
+    "To provide tools for writing, running and debugging code"
+  ),
+  q(
+    "Which environment variable commonly stores the JDK installation path?",
+    "TEMP",
+    "JAVA_HOME",
+    "USERNAME",
+    "SYSTEM_ROOT",
+    "JAVA_HOME"
+  ),
+  q(
+    "Why is the JDK's bin directory commonly added to the PATH variable?",
+    "To access Java development commands from the terminal",
+    "To increase program execution speed",
+    "To store Java source files",
+    "To automatically create Java classes",
+    "To access Java development commands from the terminal"
+  ),
+  q(
+    "Which command compiles a file named Hello.java?",
+    "java Hello.java",
+    "javac Hello.java",
+    "compile Hello.java",
+    "run Hello.java",
+    "javac Hello.java"
+  ),
+  q(
+    "Which command runs a compiled Java class named Hello?",
+    "javac Hello",
+    "java Hello.class",
+    "java Hello",
+    "run Hello",
+    "java Hello"
+  )
+]);
+
+addTopic("Java Developer", "Java program structure", [
+  q(
+    "Which keyword is used to define a class in Java?",
+    "function",
+    "class",
+    "struct",
+    "define",
+    "class"
+  ),
+  q(
+    "Which method is the conventional entry point of a Java application?",
+    "start()",
+    "run()",
+    "main()",
+    "execute()",
+    "main()"
+  ),
+  q(
+    "Which is the correct declaration of the main method?",
+    "public static void main(String[] args)",
+    "static public main(String args)",
+    "void main()",
+    "public void main(String[] args)",
+    "public static void main(String[] args)"
+  ),
+  q(
+    "Which symbol is used to terminate most Java statements?",
+    ":",
+    ".",
+    ";",
+    ",",
+    ";"
+  ),
+  q(
+    "Java is a case-sensitive language. What does this mean?",
+    "Uppercase and lowercase letters are treated differently",
+    "Java accepts only uppercase letters",
+    "Java accepts only lowercase letters",
+    "Variable names cannot contain capital letters",
+    "Uppercase and lowercase letters are treated differently"
+  ),
+  q(
+    "Which statement is used to display output in Java?",
+    "print.console()",
+    "System.out.println()",
+    "Console.write()",
+    "display()",
+    "System.out.println()"
+  ),
+  q(
+    "Which file extension is used to save Java source code?",
+    ".class",
+    ".java",
+    ".jar",
+    ".byte",
+    ".java"
+  ),
+  q(
+    "What is the purpose of curly braces in a Java class?",
+    "To define the beginning and end of a code block",
+    "To terminate statements",
+    "To declare variables",
+    "To import packages",
+    "To define the beginning and end of a code block"
+  ),
+  q(
+    "Which of the following is a valid single-line comment in Java?",
+    "// This is a comment",
+    "<!-- This is a comment -->",
+    "# This is a comment",
+    "** This is a comment",
+    "// This is a comment"
+  ),
+  q(
+    "What happens when a Java source file is successfully compiled?",
+    "It is converted into Java bytecode",
+    "It is converted directly into an HTML file",
+    "It becomes a database",
+    "It is converted into a text document",
+    "It is converted into Java bytecode"
+  )
 ]);
 
 addTopic("Java Developer", "Variables and data types", [
@@ -795,17 +961,253 @@ addTopic("Java Developer", "Variables and data types", [
   q("Which wrapper class corresponds to the primitive int type?", "Integer", "Int", "NumberInt", "Long", "Integer")
 ]);
 
-addTopic("Java Developer", "Conditions and loops", [
-  q("Which Java statement selects between alternatives based on a condition?", "if", "import", "package", "class", "if"),
-  q("Which loop checks its condition before executing the body?", "while", "do-while", "Neither", "Both always check afterward", "while"),
-  q("Which Java loop guarantees its body executes at least once?", "do-while", "while", "for", "enhanced for", "do-while"),
-  q("Which keyword exits the nearest enclosing loop?", "break", "continue", "return only", "static", "break"),
-  q("Which keyword skips the remaining statements in the current loop iteration?", "continue", "break", "final", "this", "continue"),
-  q("What is the output of: for(int i=1; i<=3; i++) System.out.print(i);", "123", "0123", "1234", "321", "123"),
-  q("Which operator is the short-circuit logical OR operator in Java?", "||", "&&", "|", "&", "||"),
-  q("Which statement can select among multiple constant or supported case labels?", "switch", "while", "continue", "new", "switch"),
-  q("How many times does for(int i=0; i<4; i++) execute its body?", "4", "3", "5", "Infinite times", "4"),
-  q("What happens if a loop condition never becomes false and there is no exit statement?", "The loop may run indefinitely", "The compiler always stops it", "The loop runs exactly once", "The program automatically restarts", "The loop may run indefinitely")
+addTopic("Java Developer", "Operators and expressions", [
+  q(
+    "Which operator is used for modulus (remainder) in Java?",
+    "/",
+    "%",
+    "//",
+    "**",
+    "%"
+  ),
+  q(
+    "What is the result of 10 / 3 when both operands are integers in Java?",
+    "3.33",
+    "3",
+    "4",
+    "1",
+    "3"
+  ),
+  q(
+    "Which operator checks whether two values are equal?",
+    "=",
+    "==",
+    "!=",
+    "<=",
+    "=="
+  ),
+  q(
+    "What is the result of 5 + 3 * 2 in Java?",
+    "16",
+    "13",
+    "11",
+    "10",
+    "11"
+  ),
+  q(
+    "Which operator represents logical AND in Java?",
+    "&",
+    "||",
+    "&&",
+    "!",
+    "&&"
+  ),
+  q(
+    "What does the expression 10 != 5 evaluate to?",
+    "true",
+    "false",
+    "10",
+    "5",
+    "true"
+  ),
+  q(
+    "Which operator increments a variable by one?",
+    "--",
+    "++",
+    "+=",
+    "**",
+    "++"
+  ),
+  q(
+    "What is the result of 7 % 3?",
+    "1",
+    "2",
+    "3",
+    "0",
+    "1"
+  ),
+  q(
+    "Which operator is used for the ternary conditional expression in Java?",
+    "??",
+    "::",
+    "?:",
+    "->",
+    "?:"
+  ),
+  q(
+    "What is the value of x after executing int x = 5; x += 3;?",
+    "5",
+    "3",
+    "8",
+    "15",
+    "8"
+  )
+]);
+
+addTopic("Java Developer", "Conditional statements", [
+  q(
+    "Which statement executes a block of code only when a condition is true?",
+    "if",
+    "for",
+    "while",
+    "import",
+    "if"
+  ),
+  q(
+    "Which statement provides an alternative block when an if condition is false?",
+    "else",
+    "break",
+    "continue",
+    "return",
+    "else"
+  ),
+  q(
+    "Which keyword is used to check multiple conditions sequentially?",
+    "else if",
+    "otherwise",
+    "repeat",
+    "next",
+    "else if"
+  ),
+  q(
+    "Which data type must a Java if condition evaluate to?",
+    "boolean",
+    "int",
+    "String",
+    "char",
+    "boolean"
+  ),
+  q(
+    "Which statement is commonly used to select among multiple cases?",
+    "switch",
+    "while",
+    "do",
+    "for",
+    "switch"
+  ),
+  q(
+    "Which keyword is commonly used to exit a switch case and prevent fall-through?",
+    "break",
+    "continue",
+    "return",
+    "final",
+    "break"
+  ),
+  q(
+    "Which operator checks whether two values are equal?",
+    "=",
+    "==",
+    "!=",
+    ">",
+    "=="
+  ),
+  q(
+    "Which operator represents logical AND in Java?",
+    "&&",
+    "||",
+    "!",
+    "%",
+    "&&"
+  ),
+  q(
+    "Which operator represents logical OR in Java?",
+    "&&",
+    "||",
+    "!",
+    "^",
+    "||"
+  ),
+  q(
+    "Which operator reverses a boolean condition?",
+    "!",
+    "&&",
+    "||",
+    "==",
+    "!"
+  )
+]);
+
+addTopic("Java Developer", "Loops", [
+  q(
+    "Which loop is generally suitable when the number of iterations is known?",
+    "for",
+    "while",
+    "do-while",
+    "switch",
+    "for"
+  ),
+  q(
+    "Which loop checks its condition before executing its body?",
+    "while",
+    "do-while",
+    "Both execute before checking",
+    "Neither",
+    "while"
+  ),
+  q(
+    "Which loop guarantees that its body executes at least once?",
+    "do-while",
+    "while",
+    "for",
+    "enhanced for",
+    "do-while"
+  ),
+  q(
+    "Which loop is commonly used to traverse elements of an array without using an index?",
+    "Enhanced for loop",
+    "do-while loop",
+    "while loop only",
+    "switch loop",
+    "Enhanced for loop"
+  ),
+  q(
+    "Which keyword immediately terminates the nearest enclosing loop?",
+    "break",
+    "continue",
+    "skip",
+    "next",
+    "break"
+  ),
+  q(
+    "What does the continue statement do inside a loop?",
+    "Skips the remaining statements in the current iteration",
+    "Terminates the entire program",
+    "Exits the loop permanently",
+    "Restarts the program",
+    "Skips the remaining statements in the current iteration"
+  ),
+  q(
+    "How many times does this loop execute? for(int i = 0; i < 5; i++)",
+    "5",
+    "4",
+    "6",
+    "Infinite times",
+    "5"
+  ),
+  q(
+    "What is the output of for(int i = 1; i <= 3; i++) System.out.print(i);?",
+    "123",
+    "0123",
+    "1234",
+    "321",
+    "123"
+  ),
+  q(
+    "What can happen if a loop condition always remains true and there is no exit statement?",
+    "The loop may run indefinitely",
+    "The loop executes only once",
+    "The compiler automatically stops the loop",
+    "The loop always produces a compilation error",
+    "The loop may run indefinitely"
+  ),
+  q(
+    "How many times does the inner statement execute in the following nested loops? for(int i=0;i<2;i++) for(int j=0;j<3;j++)",
+    "6",
+    "5",
+    "3",
+    "2",
+    "6"
+  )
 ]);
 
 // Continue with Java Developer foundation in Part 5.
@@ -813,7 +1215,7 @@ addTopic("Java Developer", "Conditions and loops", [
 // 2. JAVA DEVELOPER — FOUNDATION (CONTINUED)
 // ======================================================
 
-addTopic("Java Developer", "Methods", [
+addTopic("Java Developer", "Methods and parameters", [
   q("Which keyword specifies that a Java method does not return a value?", "void", "null", "static", "final", "void"),
   q("What is method overloading?", "Methods with the same name but different parameter lists", "Methods with different names but identical bodies", "A method calling itself", "A method declared outside a class", "Methods with the same name but different parameter lists"),
   q("What is a method parameter?", "A variable declared in the method's parameter list", "A value printed by the method", "A class constructor", "A package name", "A variable declared in the method's parameter list"),
@@ -826,7 +1228,8 @@ addTopic("Java Developer", "Methods", [
   q("What happens if a non-void method can reach its end without returning a value?", "Compilation error", "It automatically returns zero", "It automatically returns null", "The JVM skips the method", "Compilation error")
 ]);
 
-addTopic("Java Developer", "Arrays", [
+addTopic("Java Developer", "Arrays and strings", [
+  // Arrays
   q("Which syntax correctly declares an integer array in Java?", "int[] numbers;", "array int numbers;", "int numbers array;", "numbers[] int;", "int[] numbers;"),
   q("What is the index of the first element in a Java array?", "0", "1", "-1", "Depends on array size", "0"),
   q("How do you get the length of an array named data?", "data.length", "data.length()", "data.size()", "length(data)", "data.length"),
@@ -836,10 +1239,9 @@ addTopic("Java Developer", "Arrays", [
   q("What is the default value of elements in a newly created int array?", "0", "null", "1", "Undefined", "0"),
   q("Which loop is commonly used to visit every element in an array?", "for loop", "switch statement", "if statement", "try block", "for loop"),
   q("What is the time complexity of reading an array element by index?", "O(1)", "O(n)", "O(log n)", "O(n²)", "O(1)"),
-  q("Which utility class provides the sort method for Java arrays?", "Arrays", "Collections", "Objects", "System", "Arrays")
-]);
+  q("Which utility class provides the sort method for Java arrays?", "Arrays", "Collections", "Objects", "System", "Arrays"),
 
-addTopic("Java Developer", "Strings", [
+  // Strings
   q("Which Java class represents an immutable sequence of characters?", "String", "StringBuilder", "StringBuffer", "Character", "String"),
   q("Which method compares the contents of two Java strings?", "equals()", "==", "compareReference()", "same()", "equals()"),
   q("What does the == operator compare when used with two String references?", "Whether both references point to the same object", "Whether their contents are always equal", "Whether their lengths are equal", "Whether both strings are empty", "Whether both references point to the same object"),
