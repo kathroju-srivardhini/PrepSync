@@ -1,5 +1,5 @@
 
-const learningResources = {
+const sharedResources = {
     "Computer and programming fundamentals": {
         description: "Understand how computers work, what programming is, and how software is developed.",
         resources: [
@@ -581,7 +581,173 @@ const learningResources = {
                 purpose: "Understand microservices and distributed application architecture."
             }
         ]
-    }
+    },
+
+    "Introduction to Java and JVM": {
+        description: "Understand Java, its features, the JVM, JDK, JRE and how Java programs are compiled and executed.",
+        resources: [
+            {
+                title: "Getting Started with Java",
+                type: "Official Tutorial",
+                url: "https://dev.java/learn/first-steps/first-java-code/getting-started/",
+                purpose: "Understand Java basics and how Java programs are compiled and executed."
+            },
+            {
+                title: "Java Technology Overview",
+                type: "Official Tutorial",
+                url: "https://docs.oracle.com/javase/tutorial/getStarted/intro/overview.html",
+                purpose: "Learn about Java technology, platform independence and the JVM."
+            }
+        ]
+    },
+
+    "Installing JDK and setting up an IDE": {
+        description: "Learn how to install the Java Development Kit and configure an environment for Java programming.",
+        resources: [
+            {
+                title: "OpenJDK Downloads",
+                type: "Official Download",
+                url: "https://jdk.java.net/",
+                purpose: "Download and install the Java Development Kit."
+            },
+            {
+                title: "Getting Started with Java",
+                type: "Official Guide",
+                url: "https://dev.java/learn/getting-started/",
+                purpose: "Learn how to set up Java and run your first program."
+            },
+            {
+                title: "IntelliJ IDEA",
+                type: "Development Tool",
+                url: "https://www.jetbrains.com/idea/",
+                purpose: "Explore an IDE for writing, running and debugging Java programs."
+            }
+        ]
+    },
+
+    "Java program structure": {
+        description: "Understand the structure of a Java program, including classes, the main method, statements and compilation.",
+        resources: [
+            {
+                title: "Java First Steps",
+                type: "Official Tutorial",
+                url: "https://docs.oracle.com/javase/tutorial/getStarted/application/",
+                purpose: "Understand the structure and execution of a basic Java application."
+            },
+            {
+                title: "Getting Started with Java",
+                type: "Official Tutorial",
+                url: "https://dev.java/learn/first-steps/first-java-code/getting-started/",
+                purpose: "Write and execute your first Java program."
+            }
+        ]
+    },
+
+    "Operators and expressions": {
+        description: "Learn arithmetic, relational, logical, assignment and unary operators in Java.",
+        resources: [
+            {
+                title: "Java Operators",
+                type: "Official Tutorial",
+                url: "https://docs.oracle.com/javase/tutorial/java/nutsandbolts/operators.html",
+                purpose: "Understand different Java operators and how expressions are evaluated."
+            },
+            {
+                title: "Java Language Basics",
+                type: "Official Learning Resource",
+                url: "https://dev.java/learn/language-basics/",
+                purpose: "Explore Java syntax, expressions and operators."
+            }
+        ]
+    },
+
+    "Conditional statements": {
+        description: "Learn how to control program execution using if, if-else, nested conditions and switch statements.",
+        resources: [
+            {
+                title: "The if-then and if-then-else Statements",
+                type: "Official Tutorial",
+                url: "https://docs.oracle.com/javase/tutorial/java/nutsandbolts/if.html",
+                purpose: "Understand conditional execution and decision-making."
+            },
+            {
+                title: "Java Language Basics",
+                type: "Official Learning Resource",
+                url: "https://dev.java/learn/language-basics/",
+                purpose: "Learn Java control flow and conditional statements."
+            }
+        ]
+    },
+
+    "Loops": {
+        description: "Learn how to repeat instructions using for, while, do-while and enhanced for loops.",
+        resources: [
+            {
+                title: "The for, while and do-while Statements",
+                type: "Official Tutorial",
+                url: "https://docs.oracle.com/javase/tutorial/java/nutsandbolts/while.html",
+                purpose: "Understand different looping structures in Java."
+            },
+            {
+                title: "Branching Statements",
+                type: "Official Tutorial",
+                url: "https://docs.oracle.com/javase/tutorial/java/nutsandbolts/branch.html",
+                purpose: "Learn break and continue statements."
+            }
+        ]
+    },
+
+    "Methods and parameters": {
+        description: "Understand how to create reusable methods, pass parameters, return values and use method overloading.",
+        resources: [
+            {
+                title: "Defining Methods in Java",
+                type: "Official Tutorial",
+                url: "https://docs.oracle.com/javase/tutorial/java/javaOO/methods.html",
+                purpose: "Learn method declaration, parameters, return types and method calls."
+            },
+            {
+                title: "Java Methods",
+                type: "Official Learning Resource",
+                url: "https://dev.java/learn/",
+                purpose: "Explore Java programming concepts and method fundamentals."
+            }
+        ]
+    },
+};
+
+const learningResources = {
+    "Software Engineer": {
+        "Computer and programming fundamentals": sharedResources["Computer and programming fundamentals"],
+        "Choose one programming language": sharedResources["Choose one programming language"],
+        "Variables and data types": sharedResources["Variables and data types"],
+        "Conditions and loops": sharedResources["Conditions and loops"],
+        "Functions or methods": sharedResources["Functions or methods"],
+        "Arrays and strings": sharedResources["Arrays and strings"],
+        "Basic problem solving": sharedResources["Basic problem solving"],
+
+        "Object-Oriented Programming": sharedResources["Object-Oriented Programming"],
+        "Data Structures": sharedResources["Data Structures"],
+        "Algorithms": sharedResources["Algorithms"],
+        "SQL and databases": sharedResources["SQL and databases"],
+        "Git and GitHub": sharedResources["Git and GitHub"],
+        "Basic networking": sharedResources["Basic networking"],
+        "HTTP and APIs": sharedResources["HTTP and APIs"],
+
+        "Choose a development area": sharedResources["Choose a development area"],
+        "Learn the relevant framework or platform": sharedResources["Learn the relevant framework or platform"],
+        "Build real-world applications": sharedResources["Build real-world applications"],
+        "Learn testing": sharedResources["Learn testing"],
+        "Learn deployment": sharedResources["Learn deployment"],
+
+        "System Design": sharedResources["System Design"],
+        "Cloud fundamentals": sharedResources["Cloud fundamentals"],
+        "Application security": sharedResources["Application security"],
+        "Performance optimization": sharedResources["Performance optimization"],
+        "Scalable architecture": sharedResources["Scalable architecture"]
+    },
+
+    ...sharedResources
 };
 
 export default learningResources;

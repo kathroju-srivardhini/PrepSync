@@ -1,6 +1,10 @@
 import learningResources from "../Data/LearningResources.js";
-function LearningPage({topic, selectedLanguage, onLanguageSelect, onBack}){
-    const topicData=learningResources[topic];
+function LearningPage({career, topic, selectedLanguage, onLanguageSelect, onBack}){
+    const topicData=learningResources[career]?.[topic]??learningResources[topic];
+    console.log("Topic:", topic);
+console.log("Career:", career);
+console.log("Language data:", topicData?.languageSpecific);
+console.log("Java resources:", topicData?.languageSpecific?.Java);
     if(!topicData){
         return (
         <div>
@@ -49,7 +53,7 @@ function LearningPage({topic, selectedLanguage, onLanguageSelect, onBack}){
             </div>
         ))
        )}
-        {topicData.languageSpecific && !topicData.languageSpecific[selectedLanguage] &&(
+        {topicData.languageSpecific && !selectedLanguage &&(
         <p>Please select a programming language!</p>
         )}
         </div>

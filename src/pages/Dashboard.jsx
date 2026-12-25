@@ -1,5 +1,4 @@
 import PreparationCard from "../components/PreparationCard.jsx";
-import {useState} from "react";
 const preparationAreas=[
     {
         name: "DSA",

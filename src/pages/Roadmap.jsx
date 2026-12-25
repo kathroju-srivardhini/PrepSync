@@ -16,6 +16,7 @@ function Roadmap({selectedCareer,currentLevel,selectedCareerData}){
         <>
         <h2>Learning Page</h2>
         <LearningPage
+        career={selectedCareer}
         topic={learningTopic}
         selectedLanguage={selectedLanguage}
         onLanguageSelect={setSelectedLanguage}

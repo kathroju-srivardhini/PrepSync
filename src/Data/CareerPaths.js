@@ -344,44 +344,59 @@ const careerPaths = [
       }
     ],
 
-    learningPath: {
-      foundation: [
-        "Java basics",
-        "Variables and data types",
-        "Conditions and loops",
-        "Methods",
-        "Arrays",
-        "Strings"
-      ],
+    
+learningPath: {
+  foundation: [
+    "Introduction to Java and JVM",
+    "Installing JDK and setting up an IDE",
+    "Java program structure",
+    "Variables and data types",
+    "Operators and expressions",
+    "Conditional statements",
+    "Loops",
+    "Methods and parameters",
+    "Arrays and strings"
+  ],
 
-      core: [
-        "OOP",
-        "Collections Framework",
-        "Exception Handling",
-        "Generics",
-        "File Handling",
-        "DSA",
-        "SQL",
-        "DBMS"
-      ],
+  core: [
+    "Object-Oriented Programming",
+    "Constructors and access modifiers",
+    "Inheritance and polymorphism",
+    "Abstraction and interfaces",
+    "Exception handling",
+    "Collections Framework",
+    "Generics",
+    "File handling",
+    "Java 8+ features",
+    "Data Structures and algorithms",
+    "SQL and relational databases",
+    "JDBC",
+    "Git and GitHub"
+  ],
 
-      specialization: [
-        "Spring Boot",
-        "REST APIs",
-        "Database integration",
-        "Authentication",
-        "Backend project development"
-      ],
+  specialization: [
+    "Maven and dependency management",
+    "Spring Framework fundamentals",
+    "Spring Boot",
+    "REST API development",
+    "Spring Data JPA and Hibernate",
+    "Spring Security and authentication",
+    "Unit testing with JUnit and Mockito",
+    "Build a complete backend project",
+    "Deploy a Java application"
+  ],
 
-      advanced: [
-        "Testing",
-        "Spring Security",
-        "Caching",
-        "Microservices",
-        "System Design",
-        "Cloud deployment"
-      ]
-    },
+  advanced: [
+    "JVM memory management and garbage collection",
+    "Multithreading and concurrency",
+    "Design patterns",
+    "Microservices architecture",
+    "Caching and performance optimization",
+    "Application security",
+    "System design"
+  ]
+},
+
 
     technologyChoices: [
       {
