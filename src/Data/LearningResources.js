@@ -745,6 +745,39 @@ const learningResources = {
         "Application security": sharedResources["Application security"],
         "Performance optimization": sharedResources["Performance optimization"],
         "Scalable architecture": sharedResources["Scalable architecture"]
+        },
+
+    "Java Developer": {
+        "Introduction to Java and JVM":
+            sharedResources["Introduction to Java and JVM"],
+
+        "Installing JDK and setting up an IDE":
+            sharedResources["Installing JDK and setting up an IDE"],
+
+        "Java program structure":
+            sharedResources["Java program structure"],
+
+        "Variables and data types": {
+            description: sharedResources["Variables and data types"].description,
+            resources: sharedResources["Variables and data types"].languageSpecific.Java
+        },
+
+        "Operators and expressions":
+            sharedResources["Operators and expressions"],
+
+        "Conditional statements":
+            sharedResources["Conditional statements"],
+
+        "Loops":
+            sharedResources["Loops"],
+
+        "Methods and parameters":
+            sharedResources["Methods and parameters"],
+
+        "Arrays and strings": {
+            description: sharedResources["Arrays and strings"].description,
+            resources: sharedResources["Arrays and strings"].languageSpecific.Java
+        }
     },
 
     ...sharedResources

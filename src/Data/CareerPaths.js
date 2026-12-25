@@ -99,7 +99,6 @@ const careerPaths = [
     learningPath: {
       foundation: [
         "Computer and programming fundamentals",
-        "Choose one programming language",
         "Variables and data types",
         "Conditions and loops",
         "Functions or methods",
