@@ -21,7 +21,6 @@ function Roadmap({selectedCareer,currentLevel,selectedCareerData}){
         onLanguageSelect={setSelectedLanguage}
         onBack={()=>{
             setLearningTopic(null);
-            setSelectedLanguage(null);
         }}
         />
         </>
@@ -75,8 +74,7 @@ function Roadmap({selectedCareer,currentLevel,selectedCareerData}){
                         <br></br>
                         <button
                         onClick={()=>{
-                            setLearningTopic(item);
-                            setSelectedLanguage(null);
+                            setLearningTopic(item)
                         }}
                         disabled={isLocked}
                         >Learn</button>
@@ -108,8 +106,7 @@ function Roadmap({selectedCareer,currentLevel,selectedCareerData}){
                         <button
                         disabled={isLocked}
                         onClick={()=>{
-                            setLearningTopic(item);
-                            setSelectedLanguage(null);
+                            setLearningTopic(item)
                         }}
                         >Learn</button>
                         <button
@@ -139,8 +136,7 @@ function Roadmap({selectedCareer,currentLevel,selectedCareerData}){
                         <button
                         disabled={isLocked}
                         onClick={()=>{
-                            setLearningTopic(item);
-                            setSelectedLanguage(null);
+                            setLearningTopic(item)
                         }}
                         >Learn</button>
                         <button

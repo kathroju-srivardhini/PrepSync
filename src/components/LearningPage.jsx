@@ -2,18 +2,23 @@ import learningResources from "../Data/LearningResources.js";
 function LearningPage({topic, selectedLanguage, onLanguageSelect, onBack}){
     const topicData=learningResources[topic];
     if(!topicData){
-        return <p>Topic resources are not available yet!</p>
+        return (
+        <div>
+        <p>Topic resources are not available yet!</p>
+        <button onClick={onBack}>Back to continue</button>
+        </div>
+        );
     }
     return(
         <div>
             <button onClick={onBack}>Back to Roadmap</button>
             <h2>{topic}</h2>
             <p>{topicData.description}</p>
-            {topicData.options && (
+            {(topicData.options || topicData.languageSpecific) && (
         <div>
             <h3>Choose a Programming Language</h3>
             <ul>
-                {topicData.options.map((language, index)=>(
+                {(topicData.options?.map(o=>o.name)??Object.keys(topicData.languageSpecific)).map((language, index)=>(
                     <li key={index}>
                         <button onClick={()=>onLanguageSelect(language)}>{language}</button>
                     </li>
