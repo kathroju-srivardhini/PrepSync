@@ -308,12 +308,6 @@ const learningResources = {
 
     "Git and GitHub": {
         description: "Learn version control and how developers collaborate on software projects.",
-        options: [
-            {
-                name: "Git",
-                description: "Learn version control and track changes in your code."
-            }
-        ],
         resources: [
             {
                 title: "Git Handbook",
@@ -368,6 +362,7 @@ const learningResources = {
 
     "Choose a development area": {
         description: "Explore different software development areas and choose one that interests you.",
+        optionsLabel: "Choose a Development Area",
         options: [
             {
                 name: "Frontend Development",

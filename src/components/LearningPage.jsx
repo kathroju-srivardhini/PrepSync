@@ -16,7 +16,7 @@ function LearningPage({topic, selectedLanguage, onLanguageSelect, onBack}){
             <p>{topicData.description}</p>
             {(topicData.options || topicData.languageSpecific) && (
         <div>
-            <h3>Choose a Programming Language</h3>
+            <h3>{topicData.optionsLabel ?? "Choose a Programming Language"}</h3>
             {selectedLanguage && (
                 <p>Selected: <b>{selectedLanguage}</b></p>
             )}
