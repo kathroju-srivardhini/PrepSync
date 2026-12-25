@@ -1258,7 +1258,7 @@ addTopic("Java Developer", "Arrays and strings", [
 // 2. JAVA DEVELOPER — CORE
 // ======================================================
 
-addTopic("Java Developer", "OOP", [
+addTopic("Java Developer", "Object-Oriented Programming", [
   q("Which keyword is used to define a class in Java?", "class", "struct", "object", "define", "class"),
   q("Which keyword creates a new object?", "new", "this", "super", "extends", "new"),
   q("Which OOP principle restricts direct access to internal object data?", "Encapsulation", "Inheritance", "Polymorphism", "Recursion", "Encapsulation"),
@@ -1269,6 +1269,45 @@ addTopic("Java Developer", "OOP", [
   q("What is runtime polymorphism in Java commonly achieved through?", "Method overriding and dynamic method dispatch", "Method overloading only", "Constructor overloading only", "Variable declaration", "Method overriding and dynamic method dispatch"),
   q("Which access modifier allows access from anywhere, subject to module and enclosing-type accessibility rules?", "public", "private", "protected", "default", "public"),
   q("What is an abstract class?", "A class that cannot be instantiated directly and may declare abstract methods", "A class that contains only static variables", "A class that cannot have constructors", "A class that must be final", "A class that cannot be instantiated directly and may declare abstract methods")
+]);
+
+addTopic("Java Developer", "Constructors and access modifiers", [
+  q("What is a constructor in Java?", "A special member used to initialize objects", "A method that destroys objects", "A variable declared inside a class", "An interface method", "A special member used to initialize objects"),
+  q("Which statement about a constructor's name is correct?", "It must have the same name as its class", "It must always be named main", "It must start with create", "It can have any name", "It must have the same name as its class"),
+  q("Does a constructor have a return type?", "No, not even void", "Yes, it must return void", "Yes, it must return an object", "Only when overloaded", "No, not even void"),
+  q("When does Java provide a default no-argument constructor?", "When no constructor is declared in the class", "Whenever a class has a private field", "When a class extends another class", "Whenever main() is declared", "When no constructor is declared in the class"),
+  q("What is constructor overloading?", "Defining multiple constructors with different parameter lists", "Calling a constructor repeatedly", "Overriding a constructor in a subclass", "Creating constructors outside a class", "Defining multiple constructors with different parameter lists"),
+  q("Which keyword refers to the current object?", "this", "super", "static", "final", "this"),
+  q("Which access modifier restricts access to members within the declaring class?", "private", "public", "protected", "static", "private"),
+  q("Which access level applies when no access modifier is specified?", "Package-private", "Public", "Private", "Protected", "Package-private"),
+  q("What does the protected access modifier generally allow?", "Access within the same package and through subclass access in other packages", "Access only within the declaring class", "Access only from unrelated classes in other packages", "Access only from static methods", "Access within the same package and through subclass access in other packages"),
+  q("Which statement about constructors and inheritance is correct?", "Constructors are not inherited by subclasses", "Constructors are inherited like ordinary methods", "Every subclass must use a private constructor", "Constructors can be overridden", "Constructors are not inherited by subclasses")
+]);
+
+addTopic("Java Developer", "Inheritance and polymorphism", [
+  q("Which keyword is used when one Java class inherits from another class?", "extends", "implements", "inherits", "super", "extends"),
+  q("Which keyword refers to the immediate superclass from a subclass?", "super", "this", "parent", "base", "super"),
+  q("What is method overriding?", "Redefining an inherited method with a compatible signature in a subclass", "Defining methods with different parameter lists in one class", "Defining two constructors", "Calling a method recursively", "Redefining an inherited method with a compatible signature in a subclass"),
+  q("Which annotation indicates that a method is intended to override an inherited method?", "@Override", "@Inherited", "@Overload", "@Super", "@Override"),
+  q("Which type of polymorphism is commonly achieved through method overloading?", "Compile-time polymorphism", "Runtime polymorphism", "Dynamic loading", "Data abstraction", "Compile-time polymorphism"),
+  q("Runtime polymorphism in Java is commonly achieved through which feature?", "Method overriding", "Constructor overloading", "Static variable declaration", "Package importing", "Method overriding"),
+  q("Can a Java class directly extend two classes?", "No, Java supports single class inheritance", "Yes, without restriction", "Yes, if both classes are abstract", "Yes, if both classes have constructors", "No, Java supports single class inheritance"),
+  q("Which keyword prevents a class from being extended?", "final", "static", "abstract", "volatile", "final"),
+  q("What is the result of assigning a subclass object to a superclass reference?", "It is allowed through upcasting", "It is always a compilation error", "The subclass object is destroyed", "The reference becomes null", "It is allowed through upcasting"),
+  q("Which method is selected at runtime when an overridden instance method is called through a superclass reference?", "The implementation belonging to the actual object type", "Always the superclass implementation", "Always the first method in the file", "A random implementation", "The implementation belonging to the actual object type")
+]);
+
+addTopic("Java Developer", "Abstraction and interfaces", [
+  q("What is abstraction in object-oriented programming?", "Hiding implementation details and exposing essential behaviour", "Copying all variables into another class", "Making every field public", "Creating multiple objects automatically", "Hiding implementation details and exposing essential behaviour"),
+  q("Which keyword declares an abstract class in Java?", "abstract", "interface", "implements", "virtual", "abstract"),
+  q("Can an abstract class be instantiated directly?", "No", "Yes, always", "Only when it has no methods", "Only when it is public", "No"),
+  q("Which keyword declares an interface?", "interface", "implements", "extends", "abstractClass", "interface"),
+  q("Which keyword does a class use to implement an interface?", "implements", "extends", "inherits", "super", "implements"),
+  q("Can a Java class implement multiple interfaces?", "Yes", "No", "Only two interfaces", "Only if all methods are static", "Yes"),
+  q("Which statement about an abstract method is correct?", "It is declared without a method body", "It must always be private", "It must contain a complete implementation", "It cannot have a return type", "It is declared without a method body"),
+  q("What is the purpose of an interface?", "To define a contract that implementing classes agree to provide", "To store only local variables", "To create objects directly", "To replace every Java class", "To define a contract that implementing classes agree to provide"),
+  q("What are fields declared in a Java interface implicitly?", "public static final", "private volatile", "protected transient", "public abstract", "public static final"),
+  q("Which feature allows an interface to provide a method implementation that implementing classes may inherit?", "Default method", "Constructor", "Instance initializer", "Finalizer", "Default method")
 ]);
 
 addTopic("Java Developer", "Collections Framework", [
@@ -1284,7 +1323,7 @@ addTopic("Java Developer", "Collections Framework", [
   q("Which interface is commonly used to traverse a collection one element at a time?", "Iterator", "Comparator", "Serializable", "Runnable", "Iterator")
 ]);
 
-addTopic("Java Developer", "Exception Handling", [
+addTopic("Java Developer", "Exception handling", [
   q("Which block contains code that may throw an exception?", "try", "catch", "finally", "throw", "try"),
   q("Which block handles an exception thrown from a try block?", "catch", "finally", "throws", "import", "catch"),
   q("Which block generally executes whether an exception occurs or not?", "finally", "try", "throw", "assert", "finally"),
@@ -1315,7 +1354,7 @@ addTopic("Java Developer", "Generics", [
   q("Why can't Java use primitive types directly as generic type arguments?", "Generics support reference types, not primitive types", "Primitive types cannot be stored in memory", "Java converts all primitives into Strings", "Primitive types cannot be compared", "Generics support reference types, not primitive types")
 ]);
 
-addTopic("Java Developer", "File Handling", [
+addTopic("Java Developer", "File handling", [
   q("Which class is commonly used to represent a file or directory path in Java's traditional I/O API?", "File", "Scanner", "Thread", "StringBuilder", "File"),
   q("Which class reads character data from a text file?", "FileOutputStream", "FileReader", "FileWriter", "PrintStream", "FileReader"),
   q("Which class writes character data to a text file?", "FileReader", "BufferedReader", "FileWriter", "InputStream", "FileWriter"),
@@ -1328,7 +1367,20 @@ addTopic("Java Developer", "File Handling", [
   q("What is serialization in Java?", "Converting an object into a byte stream", "Converting a String into an integer", "Sorting objects by memory address", "Compiling a class at runtime", "Converting an object into a byte stream")
 ]);
 
-addTopic("Java Developer", "DSA", [
+addTopic("Java Developer", "Java 8+ features", [
+  q("Which major feature was introduced in Java 8?", "Lambda expressions", "Pointers", "Operator overloading", "Multiple class inheritance", "Lambda expressions"),
+  q("What is a functional interface?", "An interface with exactly one abstract method", "An interface with no methods", "An interface containing only static methods", "An interface that cannot be implemented", "An interface with exactly one abstract method"),
+  q("Which annotation indicates that an interface is intended to be a functional interface?", "@FunctionalInterface", "@Lambda", "@SingleMethod", "@Interface", "@FunctionalInterface"),
+  q("Which symbol is used in Java lambda expressions?", "->", "::", "=>", "<-", "->"),
+  q("What is the primary purpose of the Java Stream API?", "To process sequences of elements using declarative operations", "To create network connections", "To manage operating system processes", "To replace all Java collections", "To process sequences of elements using declarative operations"),
+  q("Which Stream operation selects elements that satisfy a condition?", "filter()", "map()", "count()", "forEach()", "filter()"),
+  q("Which Stream operation transforms each element into another value?", "map()", "filter()", "limit()", "count()", "map()"),
+  q("What is the purpose of Optional in Java?", "To represent a value that may or may not be present", "To declare a mandatory constructor", "To create a new thread", "To store only primitive values", "To represent a value that may or may not be present"),
+  q("Which operator is used for method references in Java?", "::", "->", ".", "=>", "::"),
+  q("Which Java 8 class represents a date without time or time zone information?", "LocalDate", "DateTimeZone", "TimeOnly", "CalendarDate", "LocalDate")
+]);
+
+addTopic("Java Developer", "Data Structures and algorithms", [
   q("What is the time complexity of accessing an array element by index?", "O(n)", "O(log n)", "O(1)", "O(n log n)", "O(1)"),
   q("Which data structure follows LIFO order?", "Queue", "Stack", "Linked list", "Tree", "Stack"),
   q("Which data structure follows FIFO order?", "Stack", "Heap", "Queue", "Graph", "Queue"),
@@ -1341,7 +1393,7 @@ addTopic("Java Developer", "DSA", [
   q("Which technique solves a problem by combining solutions to smaller overlapping subproblems?", "Greedy method", "Dynamic programming", "Linear search", "Bubble sort", "Dynamic programming")
 ]);
 
-addTopic("Java Developer", "SQL", [
+addTopic("Java Developer", "SQL and relational databases", [
   q("Which SQL statement retrieves data from a table?", "GET", "FETCH TABLE", "SELECT", "RETRIEVE", "SELECT"),
   q("Which clause filters rows before grouping?", "HAVING", "WHERE", "ORDER BY", "GROUP BY", "WHERE"),
   q("Which clause filters grouped results?", "WHERE", "ORDER BY", "HAVING", "DISTINCT", "HAVING"),
@@ -1351,7 +1403,18 @@ addTopic("Java Developer", "SQL", [
   q("Which JOIN returns only rows with matching values in both tables?", "LEFT JOIN", "RIGHT JOIN", "FULL OUTER JOIN", "INNER JOIN", "INNER JOIN"),
   q("Which function counts the number of rows?", "SUM()", "COUNT()", "AVG()", "MAX()", "COUNT()"),
   q("Which keyword removes duplicate rows from a SELECT result?", "UNIQUE", "DISTINCT", "DIFFERENT", "REMOVE", "DISTINCT"),
-  q("Which SQL command permanently removes a table definition and its data?", "DELETE", "REMOVE", "DROP TABLE", "TRUNCATE ROW", "DROP TABLE")
+  q("Which SQL command permanently removes a table definition and its data?", "DELETE", "REMOVE", "DROP TABLE", "TRUNCATE ROW", "DROP TABLE"),
+
+  q("What does DBMS stand for?", "Database Management System", "Data Backup Management Software", "Digital Base Mapping System", "Database Monitoring Service", "Database Management System"),
+  q("What is a primary key?", "A column that allows duplicate values", "A column or set of columns that uniquely identifies a row", "A column used only for sorting", "A column that stores encrypted data", "A column or set of columns that uniquely identifies a row"),
+  q("What is a foreign key used for?", "To uniquely identify every database", "To establish a relationship between tables", "To encrypt a database", "To create a backup", "To establish a relationship between tables"),
+  q("Which ACID property ensures that a transaction is completed entirely or not at all?", "Consistency", "Isolation", "Atomicity", "Durability", "Atomicity"),
+  q("Which ACID property ensures committed changes survive system failure?", "Durability", "Isolation", "Atomicity", "Consistency", "Durability"),
+  q("What is database normalization primarily intended to reduce?", "Query execution", "Data redundancy and update anomalies", "The number of tables to zero", "Database security", "Data redundancy and update anomalies"),
+  q("What is a database index mainly used for?", "Improving data retrieval speed", "Deleting duplicate records automatically", "Encrypting columns", "Replacing primary keys", "Improving data retrieval speed"),
+  q("What is a database transaction?", "A group of operations treated as one logical unit of work", "A database backup file", "A table relationship", "A type of SQL index", "A group of operations treated as one logical unit of work"),
+  q("What is the purpose of a COMMIT statement?", "Undo all changes", "Permanently save the transaction's changes", "Delete the current table", "Create a new database", "Permanently save the transaction's changes"),
+  q("Which normal form requires that each column contain atomic values and no repeating groups?", "First Normal Form (1NF)", "Second Normal Form (2NF)", "Third Normal Form (3NF)", "Boyce-Codd Normal Form", "First Normal Form (1NF)")
 ]);
 
 addTopic("Java Developer", "DBMS", [
@@ -1397,7 +1460,7 @@ addTopic("Java Developer", "REST APIs", [
   q("What is the purpose of an HTTP request header?", "To carry metadata about the request", "To permanently store server data", "To replace the request URL", "To execute SQL queries", "To carry metadata about the request")
 ]);
 
-addTopic("Java Developer", "Database integration", [
+addTopic("Java Developer", "JDBC", [
   q("What is JDBC used for?", "Connecting Java applications to relational databases", "Creating user interfaces", "Managing Java threads", "Building HTML pages", "Connecting Java applications to relational databases"),
   q("Which JDBC interface represents a connection to a database?", "Statement", "Connection", "ResultSet", "Driver", "Connection"),
   q("Which JDBC method is commonly used to execute a SELECT query?", "executeQuery()", "executeUpdate()", "commitQuery()", "fetchRows()", "executeQuery()"),
@@ -1408,6 +1471,19 @@ addTopic("Java Developer", "Database integration", [
   q("What is connection pooling?", "Reusing a managed set of database connections", "Creating a new database for every request", "Storing SQL queries in browser cookies", "Compressing database tables", "Reusing a managed set of database connections"),
   q("What is the purpose of a transaction in database integration?", "To group related database operations into a logical unit", "To convert SQL into JavaScript", "To automatically create user accounts", "To increase the size of a database", "To group related database operations into a logical unit"),
   q("Which approach helps prevent SQL injection when passing user input into a query?", "String concatenation", "PreparedStatement with parameters", "Building SQL with user input directly", "Disabling database constraints", "PreparedStatement with parameters")
+]);
+
+addTopic("Java Developer", "Git and GitHub", [
+  q("What is Git?", "A distributed version control system", "A programming language", "A database management system", "A web browser", "A distributed version control system"),
+  q("Which command initializes a new Git repository?", "git start", "git init", "git create", "git new", "git init"),
+  q("Which command displays the current state of the working directory and staging area?", "git log", "git status", "git show", "git branch", "git status"),
+  q("Which command stages changes for the next commit?", "git add", "git push", "git pull", "git merge", "git add"),
+  q("Which command records staged changes in the local repository?", "git save", "git upload", "git commit", "git record", "git commit"),
+  q("Which command displays the commit history?", "git history", "git log", "git status", "git branch", "git log"),
+  q("Which command creates a new branch named feature?", "git new feature", "git branch feature", "git create feature", "git fork feature", "git branch feature"),
+  q("What does git merge do?", "Combines changes from one branch into another", "Deletes all repository branches", "Downloads a remote repository", "Removes the commit history", "Combines changes from one branch into another"),
+  q("What is GitHub primarily used for?", "Hosting Git repositories and supporting collaboration", "Compiling Java programs", "Replacing the Java compiler", "Managing computer memory", "Hosting Git repositories and supporting collaboration"),
+  q("What is a pull request on GitHub?", "A proposal to merge changes from one branch into another for review", "A command to delete a repository", "A backup of the entire computer", "A method to compile source code", "A proposal to merge changes from one branch into another for review")
 ]);
 
 addTopic("Java Developer", "Authentication", [
