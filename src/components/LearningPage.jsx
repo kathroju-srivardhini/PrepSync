@@ -1,0 +1,50 @@
+import learningResources from "../Data/LearningResources.js";
+function LearningPage({topic, selectedLanguage, onLanguageSelect, onBack}){
+    const topicData=learningResources[topic];
+    if(!topicData){
+        return <p>Topic resources are not available yet!</p>
+    }
+    return(
+        <div>
+            <button onClick={onBack}>Back to Roadmap</button>
+            <h2>{topic}</h2>
+            <p>{topicData.description}</p>
+            {topicData.options && (
+        <div>
+            <h3>Choose a Programming Language</h3>
+            <ul>
+                {topicData.options.map((language, index)=>(
+                    <li key={index}>
+                        <button onClick={()=>onLanguageSelect(language)}>{language}</button>
+                    </li>
+                ))}
+            </ul>
+        </div>
+        )}
+        {topicData.languageSpecific && topicData.languageSpecific[selectedLanguage] && (
+            topicData.languageSpecific[selectedLanguage].map((resource, index)=>(
+                <div key={index}>
+                    <h4>{resource.title}</h4>
+                    <p>{resource.type}</p>
+                    <p>{resource.purpose}</p>
+                    <a href={resource.url} target="_blank" rel="noopener noreferrer">Open the Resource</a>
+                </div>
+            ))
+       )}
+       {topicData.resources && (
+        topicData.resources.map((resource, index)=>(
+            <div key={index}>
+                <h4>{resource.title}</h4>
+                    <p>{resource.type}</p>
+                    <p>{resource.purpose}</p>
+                    <a href={resource.url} target="_blank" rel="noopener noreferrer">Open the Resource</a>
+            </div>
+        ))
+       )}
+        {topicData.languageSpecific && !topicData.languageSpecific[selectedLanguage] &&(
+        <p>Please select a programming language!</p>
+        )}
+        </div>
+    );
+}
+export default LearningPage;
