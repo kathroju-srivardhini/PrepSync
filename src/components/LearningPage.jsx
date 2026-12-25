@@ -5,7 +5,7 @@ function LearningPage({topic, selectedLanguage, onLanguageSelect, onBack}){
         return (
         <div>
         <p>Topic resources are not available yet!</p>
-        <button onClick={onBack}>Back to continue</button>
+        <button onClick={onBack}>Back to Roadmap</button>
         </div>
         );
     }
@@ -17,6 +17,9 @@ function LearningPage({topic, selectedLanguage, onLanguageSelect, onBack}){
             {(topicData.options || topicData.languageSpecific) && (
         <div>
             <h3>Choose a Programming Language</h3>
+            {selectedLanguage && (
+                <p>Selected: <b>{selectedLanguage}</b></p>
+            )}
             <ul>
                 {(topicData.options?.map(o=>o.name)??Object.keys(topicData.languageSpecific)).map((language, index)=>(
                     <li key={index}>
